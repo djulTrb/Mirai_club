@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-dark.png" width="100%" alt="MIRAI Club Platform" />
+</picture>
+
 # MIRAI Club Platform
 
 Web platform for MIRAI (Minds in Rise with AI), the student AI club at Université Mouloud Mammeri de Tizi-Ouzou (UMMTO).
